@@ -1,12 +1,12 @@
 # FEA Open Dataset: Political Violence, Trials and Security Institutions in Türkiye
 
-Version 1.0 · 23 December 2026 · [Türkçe](README.tr.md)
+Version 1.1 · 25 December 2026 · [Türkçe](README.tr.md)
 
-A structured table of the 184 research files published on [furkanemirakca.com](https://furkanemirakca.com/en/): political killings, enforced disappearances, major trials, military interventions and security legislation, mostly from Türkiye between 1960 and today. The earliest record dates from 1913.
+A structured table of the 190 research files published on [furkanemirakca.com](https://furkanemirakca.com/en/): political killings, enforced disappearances, major trials, military interventions and security legislation, mostly from Türkiye between 1960 and today. The earliest record dates from 1913.
 
 For each file the table gives the date, place, type of event, court cases and their outcome, European Court of Human Rights and Constitutional Court rulings, and the level of evidence.
 
-- DOI: [10.5281/zenodo.25596974](https://doi.org/10.5281/zenodo.25596974)
+- DOI: [10.5281/zenodo.25616393](https://doi.org/10.5281/zenodo.25616393)
 - Dataset page: https://furkanemirakca.com/veri/ (in Turkish)
 - Map of the same records: https://furkanemirakca.com/atlas/ (in Turkish)
 - Research files in English: https://furkanemirakca.com/en/
@@ -31,9 +31,15 @@ All CSV files are UTF-8 and comma-separated. Every column is explained in [DATA_
 - **Suspects and defendants without a final conviction are not named.** Only their role is given.
 - **The evidence level applies to the core fact of the file**, not to every claim about it.
 
+## Changes in version 1.1
+
+- Six new trial and disappearance records, BD-14 to BD-19. The dataset now has 190 records. Their English pages do not exist yet, so `url_en` is empty for these six.
+- Court names, case numbers and decision dates were corrected or completed in 16 earlier records, using official documents.
+- Version 1.0: [10.5281/zenodo.25596974](https://doi.org/10.5281/zenodo.25596974)
+
 ## Citation
 
-Akca, F. E. (2026). *FEA Open Dataset: Political Violence, Trials and Security Institutions in Türkiye* (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25596974
+Akca, F. E. (2026). *FEA Open Dataset: Political Violence, Trials and Security Institutions in Türkiye* (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25616393
 
 ## Corrections
 

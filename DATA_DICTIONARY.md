@@ -9,7 +9,7 @@ The first column is the name used in `fea-dataset-en.csv`, the second the name u
 | title_tr | baslik | Title of the Turkish page |
 | section | bolum | Section of the site |
 | category | kategori | Sub-category, where the section has one |
-| url_en, url_tr | url | Address of the file. The Turkish files give the path only |
+| url_en, url_tr | url | Address of the file. `url_en` is empty when there is no English page yet. The Turkish files give the path only |
 | record_type | kayit_turu | event, trial, legislation, institution, document or report, process or theme |
 | event_id | olay_id | Shared code of files that describe the same event |
 | date_start, date_end | tarih_baslangic, tarih_bitis | YYYY-MM-DD. Month or day is left out when unknown |
@@ -32,7 +32,7 @@ The first column is the name used in `fea-dataset-en.csv`, the second the name u
 | – | etiket_sayilari | How often each evidence label appears in the text of the file. Zero for sections that do not use labels in the text |
 | related_files | ilgili_dosyalar | Record numbers of linked files |
 | – | kaynaklar | K numbers in the site's source archive (https://furkanemirakca.com/kaynak-arsivi/) |
-| – | belgeler | Document library numbers. Empty in version 1.0 |
+| – | belgeler | Document library numbers. Empty in version 1.1 |
 | – | dogrulanacak | What is missing or still to be verified |
 | last_updated | son_guncelleme | Last update of the file on the site |
 
