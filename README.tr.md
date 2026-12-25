@@ -1,12 +1,12 @@
-# FEA Açık Veri Seti, sürüm 1.1
+# FEA Açık Veri Seti, sürüm 1.2
 
 Yazar: Furkan Emir Akca (ORCID 0009-0003-6428-4516)
 Tarih: 25 Aralık 2026
 Adres: https://furkanemirakca.com/veri/
-DOI: https://doi.org/10.5281/zenodo.25616393
+DOI: https://doi.org/10.5281/zenodo.25635424
 Lisans: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.tr)
 
-furkanemirakca.com’daki 190 araştırma dosyasının ortak tablosu: tarih, yer, mahkeme, karar, AİHM ve AYM bilgisi, kanıt seviyesi.
+furkanemirakca.com’daki 196 araştırma dosyasının ortak tablosu: tarih, yer, mahkeme, karar, AİHM ve AYM bilgisi, kanıt seviyesi.
 
 ## Dosyalar
 
@@ -50,12 +50,14 @@ Dosyalar `data/` klasöründedir.
 - dogrulanacak: Doğrulanmamış veya eksik bilginin açık notu.
 - son_guncelleme: Kaynak dosyanın sitedeki son güncelleme tarihi.
 
-## Sürüm 1.1’de değişenler
+## Sürüm 1.2’de değişenler
 
-- Altı yeni kayıt eklendi: BD-14 ile BD-19 arası. Toplam 190 kayıt oldu.
-- Önceki 16 kayıtta mahkeme adı, dosya numarası ve karar tarihleri resmî belgelere göre düzeltildi veya tamamlandı.
+- Altı yeni kayıt eklendi: BD-20 ile BD-24 arası ve SO-13. Toplam 196 kayıt oldu.
+- Önceki beş kayıtta dava bilgileri düzeltildi veya tamamlandı: BD-07, BD-14, DN-030, FM-08 ve FM-22.
+- Etiket sayıları ve güncelleme tarihleri yenilendi.
+- Sürüm 1.1: https://doi.org/10.5281/zenodo.25616393
 - Sürüm 1.0: https://doi.org/10.5281/zenodo.25596974
 
 ## Atıf
 
-Akca, F. E. (2026). FEA Açık Veri Seti (Sürüm 1.1) [Veri seti]. Zenodo. https://doi.org/10.5281/zenodo.25616393
+Akca, F. E. (2026). FEA Açık Veri Seti (Sürüm 1.2) [Veri seti]. Zenodo. https://doi.org/10.5281/zenodo.25635424

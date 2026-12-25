@@ -32,7 +32,7 @@ The first column is the name used in `fea-dataset-en.csv`, the second the name u
 | – | etiket_sayilari | How often each evidence label appears in the text of the file. Zero for sections that do not use labels in the text |
 | related_files | ilgili_dosyalar | Record numbers of linked files |
 | – | kaynaklar | K numbers in the site's source archive (https://furkanemirakca.com/kaynak-arsivi/) |
-| – | belgeler | Document library numbers. Empty in version 1.1 |
+| – | belgeler | Document library numbers. Empty in version 1.2 |
 | – | dogrulanacak | What is missing or still to be verified |
 | last_updated | son_guncelleme | Last update of the file on the site |
 
